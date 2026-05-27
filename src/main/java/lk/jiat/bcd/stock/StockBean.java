@@ -13,6 +13,18 @@ public class StockBean implements StockService{
         stock.put("Banana", 10);
         stock.put("Mango", 15);
         stock.put("Grapes", 12);
+        stock.put("Pineapple", 18);
+        stock.put("Strawberry", 10);
+        stock.put("Watermelon", 15);
+        stock.put("Pear", 12);
+        stock.put("Peach", 18);
+        stock.put("Cherry", 10);
+        stock.put("Lemon", 15);
+        stock.put("Lime", 12);
+        stock.put("Coconut", 18);
+        stock.put("Avocado", 10);
+        stock.put("Tomato", 15);
+        stock.put("Cucumber", 12);
     }
 
     @Override
