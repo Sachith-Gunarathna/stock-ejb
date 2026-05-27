@@ -1,8 +1,11 @@
 package lk.jiat.bcd.stock;
 
+import jakarta.ejb.Stateless;
+
 import java.util.HashMap;
 import java.util.Map;
 
+@Stateless
 public class StockBean implements StockService{
 
     private Map<String,Integer> stock = new HashMap<>();
